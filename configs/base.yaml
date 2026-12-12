@@ -1,0 +1,25 @@
+dataset: cifar100
+seed: 1
+
+model:
+  backbone: resnet18_cifar
+  attn_type: null
+  use_self_distill: false
+  distill_temp: 4.0
+  distill_lambda: 0.5
+
+optim:
+  use_sam: false
+  sam_rho: 0.05
+
+train:
+  epochs: 30
+  batch_size: 128
+  eval_batch_size: 256
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  nesterov: true
+  label_smoothing: 0.1
+  precision: bf16
+  channels_last: true

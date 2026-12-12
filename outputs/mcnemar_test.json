@@ -1,0 +1,8 @@
+{
+  "n_total": 10000,
+  "both_correct_n11": 7001,
+  "base_only_n10": 651,
+  "full_only_n01": 701,
+  "both_wrong_n00": 1647,
+  "exact_p_value": 0.1826342109270045
+}

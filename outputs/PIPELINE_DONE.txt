@@ -1,0 +1,5 @@
+PIPELINE FINISHED at 2026-12-12T22:02:25
+Total elapsed: 3.64 hours (218.4 min)
+Completed (17): baseline_s1, full_s1, baseline_s2, full_s2, sam_s1, sd_s1, dpa_s1, sam_sd_s1, eca_s1, se_s1, cbam_s1, baseline_s3, full_s3, dpa_sam_s1, dpa_sd_s1, cifar10_baseline_s1, cifar10_full_s1
+Failed (0): None
+Skipped (0): None

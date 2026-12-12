@@ -1,0 +1,6 @@
+run_name: eca
+model:
+  attn_type: eca
+  use_self_distill: false
+optim:
+  use_sam: false

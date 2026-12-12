@@ -1,0 +1,41 @@
+2026-12-12 18:21:20,318 [INFO] 流水线启动: E=40, precision=bf16, 已累计=0.0 min
+2026-12-12 18:21:20,318 [INFO] [开始训练] baseline_s1 (config=baseline, seed=1, E=40, 预计 6.7 min)
+2026-12-12 18:24:02,127 [INFO] 流水线启动: E=40, precision=bf16, 已累计=0.0 min
+2026-12-12 18:24:02,181 [INFO] [开始训练] baseline_s1 (config=baseline, seed=1, E=40, 预计 4.0 min)
+2026-12-12 18:28:00,672 [INFO] [训练完成] baseline_s1: top1=76.54%, top5=93.08%, time=386.3s
+2026-12-12 18:28:00,672 [INFO] [开始训练] full_s1 (config=full, seed=1, E=40, 预计 24.7 min)
+2026-12-12 18:50:40,630 [INFO] [训练完成] full_s1: top1=76.99%, top5=94.25%, time=1359.8s
+2026-12-12 18:50:40,640 [INFO] [开始训练] baseline_s2 (config=baseline, seed=2, E=40, 预计 6.7 min)
+2026-12-12 18:56:49,231 [INFO] [训练完成] baseline_s2: top1=76.33%, top5=93.29%, time=368.5s
+2026-12-12 18:56:49,233 [INFO] [开始训练] full_s2 (config=full, seed=2, E=40, 预计 24.7 min)
+2026-12-12 19:18:58,096 [INFO] [训练完成] full_s2: top1=76.92%, top5=93.97%, time=1328.7s
+2026-12-12 19:18:58,096 [INFO] [开始训练] sam_s1 (config=sam, seed=1, E=40, 预计 13.7 min)
+2026-12-12 19:31:00,212 [INFO] [训练完成] sam_s1: top1=77.50%, top5=93.92%, time=722.0s
+2026-12-12 19:31:00,222 [INFO] [开始训练] sd_s1 (config=sd, seed=1, E=40, 预计 7.1 min)
+2026-12-12 19:37:16,506 [INFO] [训练完成] sd_s1: top1=75.93%, top5=93.12%, time=376.2s
+2026-12-12 19:37:16,506 [INFO] [开始训练] dpa_s1 (config=dpa, seed=1, E=40, 预计 12.2 min)
+2026-12-12 19:48:22,953 [INFO] [训练完成] dpa_s1: top1=75.92%, top5=92.72%, time=666.3s
+2026-12-12 19:48:22,957 [INFO] [开始训练] sam_sd_s1 (config=sam_sd, seed=1, E=40, 预计 13.5 min)
+2026-12-12 20:00:41,069 [INFO] [训练完成] sam_sd_s1: top1=76.85%, top5=93.86%, time=738.0s
+2026-12-12 20:00:41,069 [INFO] [开始训练] eca_s1 (config=eca, seed=1, E=40, 预计 7.9 min)
+2026-12-12 20:07:38,836 [INFO] [训练完成] eca_s1: top1=75.90%, top5=93.17%, time=417.6s
+2026-12-12 20:07:38,839 [INFO] [开始训练] se_s1 (config=se, seed=1, E=40, 预计 8.0 min)
+2026-12-12 20:14:38,642 [INFO] [训练完成] se_s1: top1=76.36%, top5=93.28%, time=419.7s
+2026-12-12 20:14:38,642 [INFO] [开始训练] cbam_s1 (config=cbam, seed=1, E=40, 预计 11.9 min)
+2026-12-12 20:24:49,806 [INFO] [训练完成] cbam_s1: top1=76.11%, top5=92.80%, time=611.0s
+2026-12-12 20:24:49,809 [INFO] [开始训练] baseline_s3 (config=baseline, seed=3, E=40, 预计 6.7 min)
+2026-12-12 20:30:58,441 [INFO] [训练完成] baseline_s3: top1=76.38%, top5=93.19%, time=368.5s
+2026-12-12 20:30:58,441 [INFO] [开始训练] full_s3 (config=full, seed=3, E=40, 预计 24.7 min)
+2026-12-12 20:53:07,559 [INFO] [训练完成] full_s3: top1=76.90%, top5=93.47%, time=1329.0s
+2026-12-12 20:53:07,569 [INFO] [开始训练] dpa_sam_s1 (config=dpa_sam, seed=1, E=40, 预计 24.0 min)
+2026-12-12 21:14:57,771 [INFO] [训练完成] dpa_sam_s1: top1=76.34%, top5=93.95%, time=1310.1s
+2026-12-12 21:14:57,771 [INFO] [开始训练] dpa_sd_s1 (config=dpa_sd, seed=1, E=40, 预计 13.2 min)
+2026-12-12 21:26:13,123 [INFO] [训练完成] dpa_sd_s1: top1=75.41%, top5=92.97%, time=675.2s
+2026-12-12 21:26:13,123 [INFO] [开始训练] cifar10_baseline_s1 (config=cifar10_baseline, seed=1, E=40, 预计 6.7 min)
+2026-12-12 21:32:23,085 [INFO] [训练完成] cifar10_baseline_s1: top1=94.47%, top5=99.61%, time=368.5s
+2026-12-12 21:32:23,085 [INFO] [开始训练] cifar10_full_s1 (config=cifar10_full, seed=1, E=40, 预计 24.7 min)
+2026-12-12 21:58:58,126 [INFO] [训练完成] cifar10_full_s1: top1=94.75%, top5=99.87%, time=1594.9s
+2026-12-12 21:58:58,138 [INFO] [后处理] 运行 tools/postprocess.py ...
+2026-12-12 22:01:33,096 [INFO] [效率测量] 运行 tools/benchmark_efficiency.py ...
+2026-12-12 22:02:24,017 [INFO] [结果汇总] 运行 tools/aggregate_results.py ...
+2026-12-12 22:02:25,665 [INFO] 流水线全部结束，已写出 PIPELINE_DONE.txt

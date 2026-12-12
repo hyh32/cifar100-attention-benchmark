@@ -1,0 +1,90 @@
+{
+  "baseline": {
+    "infer_params": 11220132,
+    "train_params": 11220132,
+    "infer_flops": 1110937600,
+    "infer_throughput_img_s": 16094.899551343853,
+    "infer_batch_ms": 7.952830000067479,
+    "train_iter_ms": 29.527233333404485
+  },
+  "se": {
+    "infer_params": 11309212,
+    "train_params": 11309212,
+    "infer_flops": 1111111680,
+    "infer_throughput_img_s": 15589.180280762857,
+    "infer_batch_ms": 8.210822999972152,
+    "train_iter_ms": 28.98258333322398
+  },
+  "cbam": {
+    "infer_params": 11309996,
+    "train_params": 11309996,
+    "infer_flops": 1111818880,
+    "infer_throughput_img_s": 9914.59966626793,
+    "infer_batch_ms": 12.910254000016721,
+    "train_iter_ms": 47.16858333340497
+  },
+  "eca": {
+    "infer_params": 11220168,
+    "train_params": 11220168,
+    "infer_flops": 1110956288,
+    "infer_throughput_img_s": 16207.605241442056,
+    "infer_batch_ms": 7.897527000022819,
+    "train_iter_ms": 28.46337666657443
+  },
+  "dpa": {
+    "infer_params": 11316176,
+    "train_params": 11316176,
+    "infer_flops": 1135532288,
+    "infer_throughput_img_s": 9696.204284479529,
+    "infer_batch_ms": 13.201042000000598,
+    "train_iter_ms": 64.22663666671724
+  },
+  "sam": {
+    "infer_params": 11220132,
+    "train_params": 11220132,
+    "infer_flops": 1110937600,
+    "infer_throughput_img_s": 13380.614291473294,
+    "infer_batch_ms": 9.56607799998892,
+    "train_iter_ms": 55.10343000011441
+  },
+  "sd": {
+    "infer_params": 11220132,
+    "train_params": 11258732,
+    "infer_flops": 1110937600,
+    "infer_throughput_img_s": 17991.772418695717,
+    "infer_batch_ms": 7.114363000000594,
+    "train_iter_ms": 25.642013333223684
+  },
+  "dpa_sam": {
+    "infer_params": 11316176,
+    "train_params": 11316176,
+    "infer_flops": 1135532288,
+    "infer_throughput_img_s": 9720.472621536903,
+    "infer_batch_ms": 13.168083999989904,
+    "train_iter_ms": 92.16422999985905
+  },
+  "dpa_sd": {
+    "infer_params": 11316176,
+    "train_params": 11354776,
+    "infer_flops": 1135532288,
+    "infer_throughput_img_s": 9695.684284275021,
+    "infer_batch_ms": 13.20175000000745,
+    "train_iter_ms": 46.00129000003411
+  },
+  "sam_sd": {
+    "infer_params": 11220132,
+    "train_params": 11258732,
+    "infer_flops": 1110937600,
+    "infer_throughput_img_s": 17982.48842791458,
+    "infer_batch_ms": 7.118036000028951,
+    "train_iter_ms": 51.85414666654348
+  },
+  "full": {
+    "infer_params": 11316176,
+    "train_params": 11354776,
+    "infer_flops": 1135532288,
+    "infer_throughput_img_s": 9701.95738507319,
+    "infer_batch_ms": 13.193213999984437,
+    "train_iter_ms": 92.15226000014809
+  }
+}

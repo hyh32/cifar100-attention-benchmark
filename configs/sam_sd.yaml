@@ -1,0 +1,6 @@
+run_name: sam_sd
+model:
+  attn_type: null
+  use_self_distill: true
+optim:
+  use_sam: true

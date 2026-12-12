@@ -1,0 +1,6 @@
+run_name: baseline
+model:
+  attn_type: null
+  use_self_distill: false
+optim:
+  use_sam: false

@@ -1,0 +1,6 @@
+run_name: full
+model:
+  attn_type: dpa
+  use_self_distill: true
+optim:
+  use_sam: true

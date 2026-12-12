@@ -1,0 +1,42 @@
+{
+  "run_name": "cifar10_baseline_s1",
+  "dataset": "cifar10",
+  "seed": 1,
+  "epochs_target": 40,
+  "epochs_completed": 40,
+  "failed": false,
+  "fail_reason": "",
+  "total_time_sec": 368.5449976000018,
+  "final_test_top1": 94.47,
+  "final_test_top5": 99.61,
+  "final_test_loss": 0.25720224609375,
+  "final_train_top1": 99.744,
+  "config": {
+    "dataset": "cifar10",
+    "seed": 1,
+    "model": {
+      "backbone": "resnet18_cifar",
+      "attn_type": null,
+      "use_self_distill": false,
+      "distill_temp": 4.0,
+      "distill_lambda": 0.5
+    },
+    "optim": {
+      "use_sam": false,
+      "sam_rho": 0.05
+    },
+    "train": {
+      "epochs": 40,
+      "batch_size": 128,
+      "eval_batch_size": 256,
+      "lr": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "nesterov": true,
+      "label_smoothing": 0.1,
+      "precision": "bf16",
+      "channels_last": true
+    },
+    "run_name": "cifar10_baseline_s1"
+  }
+}

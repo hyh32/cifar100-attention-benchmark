@@ -1,0 +1,7 @@
+run_name: cifar10_full
+dataset: cifar10
+model:
+  attn_type: dpa
+  use_self_distill: true
+optim:
+  use_sam: true

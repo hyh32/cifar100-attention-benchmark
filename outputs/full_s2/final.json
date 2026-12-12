@@ -1,0 +1,42 @@
+{
+  "run_name": "full_s2",
+  "dataset": "cifar100",
+  "seed": 2,
+  "epochs_target": 40,
+  "epochs_completed": 40,
+  "failed": false,
+  "fail_reason": "",
+  "total_time_sec": 1328.7410734999976,
+  "final_test_top1": 76.92,
+  "final_test_top5": 93.97,
+  "final_test_loss": 0.92820673828125,
+  "final_train_top1": 99.15,
+  "config": {
+    "dataset": "cifar100",
+    "seed": 2,
+    "model": {
+      "backbone": "resnet18_cifar",
+      "attn_type": "dpa",
+      "use_self_distill": true,
+      "distill_temp": 4.0,
+      "distill_lambda": 0.5
+    },
+    "optim": {
+      "use_sam": true,
+      "sam_rho": 0.05
+    },
+    "train": {
+      "epochs": 40,
+      "batch_size": 128,
+      "eval_batch_size": 256,
+      "lr": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "nesterov": true,
+      "label_smoothing": 0.1,
+      "precision": "bf16",
+      "channels_last": true
+    },
+    "run_name": "full_s2"
+  }
+}

@@ -1,0 +1,6 @@
+run_name: sam
+model:
+  attn_type: null
+  use_self_distill: false
+optim:
+  use_sam: true

@@ -1,0 +1,22 @@
+{
+  "run_name": "cifar10_full_s1",
+  "dataset": "cifar10",
+  "per_class_acc": [
+    96.2,
+    97.5,
+    94.1,
+    87.5,
+    96.2,
+    90.8,
+    96.5,
+    96.4,
+    96.2,
+    96.1
+  ],
+  "robustness": {
+    "clean_top1": 94.73,
+    "gaussian_0.15_top1": 87.31,
+    "blur_3x3_top1": 57.21,
+    "brightness_1.2_top1": 94.26
+  }
+}

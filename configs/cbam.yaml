@@ -1,0 +1,6 @@
+run_name: cbam
+model:
+  attn_type: cbam
+  use_self_distill: false
+optim:
+  use_sam: false

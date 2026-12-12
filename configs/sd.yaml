@@ -1,0 +1,6 @@
+run_name: sd
+model:
+  attn_type: null
+  use_self_distill: true
+optim:
+  use_sam: false

@@ -1,0 +1,42 @@
+{
+  "run_name": "sam_sd_s1",
+  "dataset": "cifar100",
+  "seed": 1,
+  "epochs_target": 40,
+  "epochs_completed": 40,
+  "failed": false,
+  "fail_reason": "",
+  "total_time_sec": 738.0066290000032,
+  "final_test_top1": 76.85,
+  "final_test_top5": 93.86,
+  "final_test_loss": 0.93518544921875,
+  "final_train_top1": 98.992,
+  "config": {
+    "dataset": "cifar100",
+    "seed": 1,
+    "model": {
+      "backbone": "resnet18_cifar",
+      "attn_type": null,
+      "use_self_distill": true,
+      "distill_temp": 4.0,
+      "distill_lambda": 0.5
+    },
+    "optim": {
+      "use_sam": true,
+      "sam_rho": 0.05
+    },
+    "train": {
+      "epochs": 40,
+      "batch_size": 128,
+      "eval_batch_size": 256,
+      "lr": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "nesterov": true,
+      "label_smoothing": 0.1,
+      "precision": "bf16",
+      "channels_last": true
+    },
+    "run_name": "sam_sd_s1"
+  }
+}

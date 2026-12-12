@@ -1,0 +1,7 @@
+run_name: cifar10_baseline
+dataset: cifar10
+model:
+  attn_type: null
+  use_self_distill: false
+optim:
+  use_sam: false
